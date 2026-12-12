@@ -2,13 +2,29 @@ name: Lanternfish isolated validation
 on:
   push:
     branches: [validation/perf-pr3]
+    paths: ['.github/workflows/lanternfish-validation.yml']
 permissions:
   contents: read
 concurrency:
   group: lanternfish-perf-pr3-validation
   cancel-in-progress: true
 jobs:
+  runner-probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    steps:
+      - name: Runner availability without checkout or third-party actions
+        shell: pwsh
+        run: |
+          Write-Host $PSVersionTable.PSVersion
+          Write-Host $env:RUNNER_OS
+          Write-Host $env:RUNNER_ARCH
   portable:
+    needs: runner-probe
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
@@ -18,7 +34,7 @@ jobs:
           - name: baseline
             ref: 57983ce94864bae773ae591970175ea9d2bff4e0
           - name: candidate
-            ref: 4ee6883d13bc010e9af18db1b0f1672259cc69ef
+            ref: 331d30ab0bf3f53774c26b6957419f3754bf6308
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -44,6 +60,7 @@ jobs:
           path: receipts/
           retention-days: 7
   uwp:
+    needs: runner-probe
     runs-on: windows-2025
     timeout-minutes: 55
     strategy:
@@ -53,7 +70,7 @@ jobs:
           - name: baseline
             ref: 57983ce94864bae773ae591970175ea9d2bff4e0
           - name: candidate
-            ref: 4ee6883d13bc010e9af18db1b0f1672259cc69ef
+            ref: 331d30ab0bf3f53774c26b6957419f3754bf6308
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
