@@ -1,0 +1,96 @@
+name: Lanternfish isolated validation
+on:
+  push:
+    branches: [validation/perf-pr3]
+permissions:
+  contents: read
+concurrency:
+  group: lanternfish-perf-pr3-validation
+  cancel-in-progress: true
+jobs:
+  portable:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: baseline
+            ref: 57983ce94864bae773ae591970175ea9d2bff4e0
+          - name: candidate
+            ref: 4ee6883d13bc010e9af18db1b0f1672259cc69ef
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ matrix.ref }}
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: '10.0.x'
+      - name: Portable tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "${{ matrix.ref }}"
+          dotnet --info
+          mkdir -p receipts
+          git rev-parse HEAD > receipts/commit.txt
+          dotnet test Lanternfish.Personal.Tests/Lanternfish.Personal.Tests.csproj -c Release --logger "trx;LogFileName=personal.trx" --results-directory receipts
+          dotnet test Lanternfish.Player.Logic.Tests/Lanternfish.Player.Logic.Tests.csproj -c Release --logger "trx;LogFileName=player.trx" --results-directory receipts
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: portable-${{ matrix.name }}
+          path: receipts/
+          retention-days: 7
+  uwp:
+    runs-on: windows-2025
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: baseline
+            ref: 57983ce94864bae773ae591970175ea9d2bff4e0
+          - name: candidate
+            ref: 4ee6883d13bc010e9af18db1b0f1672259cc69ef
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ matrix.ref }}
+          persist-credentials: false
+      - name: Check exact SDK and toolchain
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ((git rev-parse HEAD) -ne '${{ matrix.ref }}') { throw 'Wrong source commit' }
+          New-Item -ItemType Directory -Force receipts | Out-Null
+          git rev-parse HEAD | Set-Content receipts/commit.txt
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $vs = & $vswhere -latest -products '*' -requires Microsoft.VisualStudio.ComponentGroup.UWP.NetCoreAndStandard Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -format json | ConvertFrom-Json
+          if (!$vs) { throw 'No VS instance with UWP .NET Native and C++ tools' }
+          $msbuild = Join-Path $vs[0].installationPath 'MSBuild\Current\Bin\MSBuild.exe'
+          $sdk = "${env:ProgramFiles(x86)}\Windows Kits\10\bin\10.0.26100.0\x64\fxc.exe"
+          if (!(Test-Path $msbuild) -or !(Test-Path $sdk)) { throw 'MSBuild or required SDK shader compiler missing' }
+          $vs | ConvertTo-Json -Depth 5 | Set-Content receipts/toolchain.json
+          & $msbuild -version
+          "LF_MSBUILD=$msbuild" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+      - name: UWP Debug x64
+        shell: pwsh
+        run: |
+          & $env:LF_MSBUILD XboxMusicPlayer/XboxMusicPlayer.csproj /restore /p:Configuration=Debug /p:Platform=x64 /p:AppxPackageSigningEnabled=false /v:m /nologo /bl:receipts/debug.binlog 2>&1 | Tee-Object -FilePath receipts/debug.log
+          if ($LASTEXITCODE -ne 0) { throw "Debug MSBuild exited $LASTEXITCODE" }
+      - name: UWP Release x64 SideloadOnly
+        shell: pwsh
+        run: |
+          & $env:LF_MSBUILD XboxMusicPlayer/XboxMusicPlayer.csproj /restore /p:Configuration=Release /p:Platform=x64 /p:UapAppxPackageBuildMode=SideloadOnly /p:AppxPackageSigningEnabled=false /v:n /nologo /bl:receipts/release.binlog 2>&1 | Tee-Object -FilePath receipts/release.log
+          if ($LASTEXITCODE -ne 0) { throw "Release MSBuild exited $LASTEXITCODE" }
+          foreach ($stage in @('Processing application code', 'Generating native code')) {
+            if (!(Select-String -Path receipts/release.log -Pattern $stage -SimpleMatch -Quiet)) { throw "Missing required .NET Native stage: $stage" }
+          }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: uwp-${{ matrix.name }}
+          path: receipts/
+          retention-days: 7
