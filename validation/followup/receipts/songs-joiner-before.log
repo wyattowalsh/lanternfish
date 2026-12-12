@@ -1,0 +1,11 @@
+PASS LateSnapshotCannotRepopulate
+PASS EmptyRestoreStillNotifies
+PASS LateCrawlCannotRepublishOrSave
+PASS RetiredForegroundProbeIsCanceled
+PASS InvalidatedSongsBuildDrainsBeforeReplacement
+PASS BackgroundRoundTripDoesNotRestartRetiredCaller
+PASS CancelingOriginalCallerDoesNotPoisonJoiningCaller
+FAIL CanceledJoinerReturnsBeforeUninterruptibleResolve: Canceled joining caller waited for uninterruptible I/O
+7/8 headless production-source tests passed.
+
+Exit: 1

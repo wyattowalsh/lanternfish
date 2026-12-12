@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  Restored /tmp/lanternfish-pr3-snxnj0j9/followup-final/Lanternfish.Personal.Tests/Lanternfish.Personal.Tests.csproj (in 819 ms).
+  Restored /tmp/lanternfish-pr3-snxnj0j9/followup-final/Lanternfish.Personal/Lanternfish.Personal.csproj (in 819 ms).
+  Lanternfish.Personal -> /tmp/lanternfish-pr3-snxnj0j9/followup-final/Lanternfish.Personal/bin/Release/netstandard2.0/Lanternfish.Personal.dll
+  Lanternfish.Personal.Tests -> /tmp/lanternfish-pr3-snxnj0j9/followup-final/Lanternfish.Personal.Tests/bin/Release/net10.0/Lanternfish.Personal.Tests.dll
+Test run for /tmp/lanternfish-pr3-snxnj0j9/followup-final/Lanternfish.Personal.Tests/bin/Release/net10.0/Lanternfish.Personal.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: /tmp/lanternfish-pr3-snxnj0j9/receipts/followup-final/Lanternfish.Personal.Tests.trx
+
+Passed!  - Failed:     0, Passed:    75, Skipped:     0, Total:    75, Duration: 1 s - Lanternfish.Personal.Tests.dll (net10.0)
+VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.

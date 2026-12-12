@@ -1,0 +1,8 @@
+PASS LateSnapshotCannotRepopulate
+PASS EmptyRestoreStillNotifies
+PASS LateCrawlCannotRepublishOrSave
+PASS RetiredForegroundProbeIsCanceled
+FAIL InvalidatedSongsBuildDrainsBeforeReplacement: Invalidating the catalog did not cancel the outstanding Songs resolve
+4/5 headless production-source tests passed.
+
+Exit: 1

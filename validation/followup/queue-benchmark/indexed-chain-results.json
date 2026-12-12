@@ -1,0 +1,122 @@
+[
+  {
+    "n": 100,
+    "scenario": "unchanged",
+    "baseline_us": 89.021,
+    "baseline_bytes": 4088,
+    "previous_us": 1.993,
+    "previous_bytes": 0,
+    "improved_us": 2.45,
+    "improved_bytes": 0
+  },
+  {
+    "n": 100,
+    "scenario": "reversed-distinct",
+    "baseline_us": 68.634,
+    "baseline_bytes": 4088,
+    "previous_us": 40.502,
+    "previous_bytes": 20712,
+    "improved_us": 23.568,
+    "improved_bytes": 12360
+  },
+  {
+    "n": 100,
+    "scenario": "reversed-duplicates",
+    "baseline_us": 79.976,
+    "baseline_bytes": 4088,
+    "previous_us": 19.539,
+    "previous_bytes": 5400,
+    "improved_us": 17.999,
+    "improved_bytes": 4248
+  },
+  {
+    "n": 1000,
+    "scenario": "unchanged",
+    "baseline_us": 7586.579,
+    "baseline_bytes": 40088,
+    "previous_us": 18.907,
+    "previous_bytes": 0,
+    "improved_us": 18.672,
+    "improved_bytes": 0
+  },
+  {
+    "n": 1000,
+    "scenario": "reversed-distinct",
+    "baseline_us": 7128.984,
+    "baseline_bytes": 40088,
+    "previous_us": 468.804,
+    "previous_bytes": 206336,
+    "improved_us": 219.727,
+    "improved_bytes": 122384
+  },
+  {
+    "n": 1000,
+    "scenario": "reversed-duplicates",
+    "baseline_us": 7970.564,
+    "baseline_bytes": 40088,
+    "previous_us": 181.111,
+    "previous_bytes": 54432,
+    "improved_us": 158.263,
+    "improved_bytes": 42480
+  },
+  {
+    "n": 5000,
+    "scenario": "unchanged",
+    "baseline_us": 197926.482,
+    "baseline_bytes": 200088,
+    "previous_us": 114.23,
+    "previous_bytes": 0,
+    "improved_us": 112.349,
+    "improved_bytes": 0
+  },
+  {
+    "n": 5000,
+    "scenario": "reversed-distinct",
+    "baseline_us": 218586.794,
+    "baseline_bytes": 200088,
+    "previous_us": 5668.579,
+    "previous_bytes": 971544,
+    "improved_us": 3212.679,
+    "improved_bytes": 551592
+  },
+  {
+    "n": 5000,
+    "scenario": "reversed-duplicates",
+    "baseline_us": 496038.044,
+    "baseline_bytes": 200088,
+    "previous_us": 3082.534,
+    "previous_bytes": 262336,
+    "improved_us": 2990.04,
+    "improved_bytes": 202384
+  },
+  {
+    "n": 10000,
+    "scenario": "unchanged",
+    "baseline_us": 726896.108,
+    "baseline_bytes": 400088,
+    "previous_us": 233.838,
+    "previous_bytes": 0,
+    "improved_us": 231.124,
+    "improved_bytes": 0
+  },
+  {
+    "n": 10000,
+    "scenario": "reversed-distinct",
+    "baseline_us": 876684.603,
+    "baseline_bytes": 400088,
+    "previous_us": 10732.948,
+    "previous_bytes": 1982128,
+    "improved_us": 7664.327,
+    "improved_bytes": 1142176
+  },
+  {
+    "n": 10000,
+    "scenario": "reversed-duplicates",
+    "baseline_us": 775837.865,
+    "baseline_bytes": 400088,
+    "previous_us": 1662.46,
+    "previous_bytes": 535760,
+    "improved_us": 1872.618,
+    "improved_bytes": 415808
+  }
+]

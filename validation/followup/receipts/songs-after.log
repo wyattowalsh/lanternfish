@@ -1,0 +1,8 @@
+PASS LateSnapshotCannotRepopulate
+PASS EmptyRestoreStillNotifies
+PASS LateCrawlCannotRepublishOrSave
+PASS RetiredForegroundProbeIsCanceled
+PASS InvalidatedSongsBuildDrainsBeforeReplacement
+5/5 headless production-source tests passed.
+
+Exit: 0

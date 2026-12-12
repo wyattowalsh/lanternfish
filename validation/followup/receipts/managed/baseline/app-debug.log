@@ -1,0 +1,48 @@
+warning CS1701: Assuming assembly reference 'System.Runtime, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' used by 'Windows' matches identity 'System.Runtime, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' of 'System.Runtime', you may need to supply runtime policy
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/Visualizer/ScenePresenter.cs(80,16): warning CS8618: Non-nullable field '_renderer' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/Visualizer/ScenePresenter.cs(80,16): warning CS8618: Non-nullable property 'FailureDetail' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/Visualizer/ScenePresenter.cs(80,16): warning CS8618: Non-nullable property 'FailureCode' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/Visualizer/ScenePresenter.cs(418,25): warning CS8625: Cannot convert null literal to non-nullable reference type.
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/Visualizer/SceneRenderer.cs(79,16): warning CS8618: Non-nullable property 'FailureDetail' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/Visualizer/SceneRenderer.cs(79,16): warning CS8618: Non-nullable property 'FailureCode' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/ConnectSourcePage.xaml.cs(563,61): warning CS8604: Possible null reference argument for parameter 'baseUri' in 'JellyfinSource.JellyfinSource(string sourceId, string displayName, Uri baseUri, IMediaBrowserAuthStrategy authStrategy, string deviceId, HttpClient? httpClient = null)'.
+/tmp/lanternfish-pr3-snxnj0j9/baseline/XboxMusicPlayer/ConnectSourcePage.xaml.cs(564,57): warning CS8604: Possible null reference argument for parameter 'baseUri' in 'EmbySource.EmbySource(string sourceId, string displayName, Uri baseUri, IMediaBrowserAuthStrategy authStrategy, string deviceId, HttpClient? httpClient = null, string pathPrefix = "")'.
+warning CS1701: Assuming assembly reference 'System.Numerics.Vectors, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' used by 'Windows' matches identity 'System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' of 'System.Numerics.Vectors', you may need to supply runtime policy
+xaml.generated.cs(363,49): warning CS0414: The field 'PlaylistPage.PlayButton' is assigned but its value is never used
+xaml.generated.cs(275,47): warning CS0414: The field 'NowPlayingPage.WindowRoot' is assigned but its value is never used
+xaml.generated.cs(50,55): warning CS0414: The field 'BrowsePage.StatusRow' is assigned but its value is never used
+xaml.generated.cs(155,49): warning CS0414: The field 'FeatureCardControl.TrySomethingNewButton' is assigned but its value is never used
+xaml.generated.cs(383,55): warning CS0414: The field 'SearchPage.SectionsHost' is assigned but its value is never used
+xaml.generated.cs(389,51): warning CS0414: The field 'SettingsPage.RailList' is assigned but its value is never used
+xaml.generated.cs(286,49): warning CS0414: The field 'NowPlayingPage.NextSceneButton' is assigned but its value is never used
+xaml.generated.cs(106,49): warning CS0414: The field 'ConnectSourcePage.ApiKeyConnectButton' is assigned but its value is never used
+xaml.generated.cs(265,55): warning CS0414: The field 'HomePage.StatusRow' is assigned but its value is never used
+xaml.generated.cs(51,51): warning CS0414: The field 'BrowsePage.SubcategoryTabs' is assigned but its value is never used
+xaml.generated.cs(150,47): warning CS0414: The field 'FeatureCardControl.Root' is assigned but its value is never used
+xaml.generated.cs(29,49): warning CS0414: The field 'ArtistPage.ShuffleButton' is assigned but its value is never used
+xaml.generated.cs(146,49): warning CS0414: The field 'EqualizerControl.CollapseButton' is assigned but its value is never used
+xaml.generated.cs(378,52): warning CS0414: The field 'SearchPage.TopNav' is assigned but its value is never used
+xaml.generated.cs(7,49): warning CS0414: The field 'AlbumPage.ShuffleButton' is assigned but its value is never used
+xaml.generated.cs(8,49): warning CS0414: The field 'AlbumPage.ArtistButton' is assigned but its value is never used
+xaml.generated.cs(92,49): warning CS0414: The field 'ConnectSourcePage.ContinueButton' is assigned but its value is never used
+xaml.generated.cs(364,49): warning CS0414: The field 'PlaylistPage.ShuffleButton' is assigned but its value is never used
+xaml.generated.cs(49,49): warning CS0414: The field 'BrowsePage.NewPlaylistButton' is assigned but its value is never used
+xaml.generated.cs(245,59): warning CS0414: The field 'TopNavControl.RightContentHost' is assigned but its value is never used
+xaml.generated.cs(131,47): warning CS0414: The field 'EqualizerControl.AdvancedLayoutGrid' is assigned but its value is never used
+xaml.generated.cs(287,49): warning CS0414: The field 'NowPlayingPage.HideUiButton' is assigned but its value is never used
+xaml.generated.cs(393,55): warning CS0414: The field 'SettingsPage.EqWorkshop' is assigned but its value is never used
+xaml.generated.cs(224,52): warning CS0414: The field 'StatusRowControl.ProgressTextBlock' is assigned but its value is never used
+xaml.generated.cs(102,49): warning CS0414: The field 'ConnectSourcePage.PasswordConnectButton' is assigned but its value is never used
+xaml.generated.cs(382,49): warning CS0414: The field 'SearchPage.HeroButton' is assigned but its value is never used
+xaml.generated.cs(284,49): warning CS0414: The field 'NowPlayingPage.PreviousSceneButton' is assigned but its value is never used
+xaml.generated.cs(87,49): warning CS0414: The field 'ConnectSourcePage.SubsonicConnectButton' is assigned but its value is never used
+xaml.generated.cs(157,53): warning CS0414: The field 'FeatureCardControl.ReasonPanel' is assigned but its value is never used
+xaml.generated.cs(381,55): warning CS0414: The field 'SearchPage.ResultsScroller' is assigned but its value is never used
+xaml.generated.cs(36,53): warning CS0414: The field 'ArtistPage.TracksLoadingPanel' is assigned but its value is never used
+xaml.generated.cs(98,49): warning CS0414: The field 'ConnectSourcePage.ApiKeyCard' is assigned but its value is never used
+xaml.generated.cs(6,49): warning CS0414: The field 'AlbumPage.PlayButton' is assigned but its value is never used
+xaml.generated.cs(156,49): warning CS0414: The field 'FeatureCardControl.BackToResumeButton' is assigned but its value is never used
+xaml.generated.cs(158,52): warning CS0414: The field 'FeatureCardControl.QualityText' is assigned but its value is never used
+xaml.generated.cs(30,49): warning CS0414: The field 'ArtistPage.ArtistInfoButton' is assigned but its value is never used
+xaml.generated.cs(283,49): warning CS0414: The field 'NowPlayingPage.BackButton' is assigned but its value is never used
+xaml.generated.cs(151,53): warning CS0414: The field 'FeatureCardControl.TextBlockPanel' is assigned but its value is never used

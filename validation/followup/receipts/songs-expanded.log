@@ -1,0 +1,10 @@
+PASS LateSnapshotCannotRepopulate
+PASS EmptyRestoreStillNotifies
+PASS LateCrawlCannotRepublishOrSave
+PASS RetiredForegroundProbeIsCanceled
+PASS InvalidatedSongsBuildDrainsBeforeReplacement
+PASS BackgroundRoundTripDoesNotRestartRetiredCaller
+PASS CancelingOriginalCallerDoesNotPoisonJoiningCaller
+7/7 headless production-source tests passed.
+
+Exit: 0
