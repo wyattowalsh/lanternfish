@@ -1,0 +1,118 @@
+{
+  "sdk": "10.0.405",
+  "os": "Ubuntu 24.04 Linux x64",
+  "baseline": "57983ce94864bae773ae591970175ea9d2bff4e0",
+  "initial_candidate": "4ee6883d13bc010e9af18db1b0f1672259cc69ef",
+  "tested_candidate": "e66f36e5ed517afde93b30b72fcf0fe7509d7528",
+  "tests": [
+    {
+      "label": "baseline",
+      "sha": "57983ce94864bae773ae591970175ea9d2bff4e0",
+      "file": "Lanternfish.Personal.Tests.trx",
+      "sha256": "bc2553a92fb914597955c2621982d4e1f3656d2f27f1b18b4a23595294752c17",
+      "counters": {
+        "total": 75,
+        "executed": 75,
+        "passed": 75,
+        "failed": 0,
+        "notExecuted": 0
+      }
+    },
+    {
+      "label": "baseline",
+      "sha": "57983ce94864bae773ae591970175ea9d2bff4e0",
+      "file": "Lanternfish.Player.Logic.Tests.trx",
+      "sha256": "b50279537c33b897f3b0f35283011ed3a0f8b5258c16b9d8f129f00c8708b56b",
+      "counters": {
+        "total": 195,
+        "executed": 195,
+        "passed": 195,
+        "failed": 0,
+        "notExecuted": 0
+      }
+    },
+    {
+      "label": "candidate",
+      "sha": "4ee6883d13bc010e9af18db1b0f1672259cc69ef",
+      "file": "Lanternfish.Personal.Tests.trx",
+      "sha256": "2ff9f07d9b59108186a2f35958d385d487b830602840ed407067d97e08211342",
+      "counters": {
+        "total": 75,
+        "executed": 75,
+        "passed": 75,
+        "failed": 0,
+        "notExecuted": 0
+      }
+    },
+    {
+      "label": "candidate",
+      "sha": "4ee6883d13bc010e9af18db1b0f1672259cc69ef",
+      "file": "Lanternfish.Player.Logic.Tests.trx",
+      "sha256": "257c950820ba415bf57167ffa2d5bfcc7fb78beb0efeab2e69c02112eebdb94a",
+      "counters": {
+        "total": 199,
+        "executed": 199,
+        "passed": 199,
+        "failed": 0,
+        "notExecuted": 0
+      }
+    },
+    {
+      "label": "focus",
+      "sha": "331d30ab0bf3f53774c26b6957419f3754bf6308",
+      "file": "player-focus.trx",
+      "sha256": "dcd45a02f2d66efe11ee73085c83c72247dc83f5da175a727aa34f1d6d91c21f",
+      "counters": {
+        "total": 205,
+        "executed": 205,
+        "passed": 205,
+        "failed": 0,
+        "notExecuted": 0
+      }
+    },
+    {
+      "label": "final",
+      "sha": "e66f36e5ed517afde93b30b72fcf0fe7509d7528",
+      "file": "Lanternfish.Personal.Tests.trx",
+      "sha256": "2ad6a3f77468f9ee22b217e16f0c3832ce71490ff03b3e1bfe1746e6293c0c49",
+      "counters": {
+        "total": 75,
+        "executed": 75,
+        "passed": 75,
+        "failed": 0,
+        "notExecuted": 0
+      }
+    },
+    {
+      "label": "final",
+      "sha": "e66f36e5ed517afde93b30b72fcf0fe7509d7528",
+      "file": "Lanternfish.Player.Logic.Tests.trx",
+      "sha256": "a01ad6a706d8ff775b81f025fdf03579bb98606cff0666323da614f761242b83",
+      "counters": {
+        "total": 205,
+        "executed": 205,
+        "passed": 205,
+        "failed": 0,
+        "notExecuted": 0
+      }
+    }
+  ],
+  "scope": "Portable test execution and headless production-source checks only. No UWP, WinRT, GPU or Xbox execution.",
+  "headless_catalog": {
+    "before_sha": "331d30ab0bf3f53774c26b6957419f3754bf6308",
+    "before_exit": 1,
+    "before_passed": 3,
+    "corrected_sha": "e66f36e5ed517afde93b30b72fcf0fe7509d7528",
+    "corrected_exit": 0,
+    "corrected_passed": 4,
+    "cases": 4
+  },
+  "static": {
+    "sha": "e66f36e5ed517afde93b30b72fcf0fe7509d7528",
+    "changed_cs_files": 29,
+    "syntax_errors_debug": 0,
+    "syntax_errors_release": 0,
+    "git_diff_check_exit": 0,
+    "clean_worktree": true
+  }
+}

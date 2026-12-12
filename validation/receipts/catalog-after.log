@@ -1,0 +1,7 @@
+PASS LateSnapshotCannotRepopulate
+PASS EmptyRestoreStillNotifies
+PASS LateCrawlCannotRepublishOrSave
+PASS RetiredForegroundProbeIsCanceled
+4/4 headless production-source tests passed.
+
+Exit: 0

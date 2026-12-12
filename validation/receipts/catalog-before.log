@@ -1,0 +1,7 @@
+PASS LateSnapshotCannotRepopulate
+PASS EmptyRestoreStillNotifies
+PASS LateCrawlCannotRepublishOrSave
+FAIL RetiredForegroundProbeIsCanceled: Foreground restoration's in-flight probe was not canceled by the next background transition
+3/4 headless production-source tests passed.
+
+Exit: 1
