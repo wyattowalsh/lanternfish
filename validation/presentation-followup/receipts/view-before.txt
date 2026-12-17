@@ -1,0 +1,20 @@
+FAIL ArtistArt: artist still owns decoded art
+  hidden artist scan: additional source calls=62, added rows=63
+FAIL ArtistScan: scan crossed background boundary
+FAIL ArtistDisposed: disposed page accepted metadata, art or tracks
+FAIL AlbumLateCompletion: obsolete work overwrote resumed album
+FAIL AlbumHighlight: hidden album retained art or processed playback event
+FAIL SearchFast: spinner reappeared after fast results
+FAIL SearchDebounce: debounce launched hidden work
+FAIL SearchInFlight: hidden search published
+FAIL SearchRetain: hidden search retained art
+FAIL SearchLateOnly: first slow source's only match was discarded
+FAIL SearchResumeLateSource: lost outstanding source, replayed completed search or accepted retired result
+FAIL SearchSourceTimeout: source timeout discarded local results
+PASS SearchAliasGrouping
+FAIL ArtistNavigationOwnership: navigation history pins decoded bitmaps
+FAIL OverlappingArtistGenerations: retired completion overwrote the replacement generation
+PASS SupersededSearch
+FAIL ThrowingCancellationDuringHide: One or more errors occurred. (fault injection)
+FAIL CrawlCancellationReentry: source cancellation ran under catalog lock
+2/18 passed

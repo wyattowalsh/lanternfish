@@ -1,0 +1,147 @@
+{
+  "host": "Linux x64, .NET SDK 10.0.405",
+  "scope": "Portable suites, source-linked scenarios with substitutes, and managed C# reference checks. No native build or device run.",
+  "before": {
+    "sha": "d769210040537acebea60c9cf70f61925da70884",
+    "tree": "87006daeaf0af0cb8967ff5b460a4a1ddacb0bcf",
+    "personal": {
+      "total": 75,
+      "passed": 75,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "player": {
+      "total": 212,
+      "passed": 212,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "catalog": {
+      "passed": 8,
+      "failed": 0
+    },
+    "usb": {
+      "passed": 6,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 0,
+      "failed": 2
+    },
+    "view": {
+      "passed": 2,
+      "failed": 16
+    },
+    "playback": {
+      "passed": 4,
+      "failed": 6
+    },
+    "bytesPer1000SingleSourceBinds": {
+      "median": 1056000,
+      "min": 1056000,
+      "max": 1056000
+    },
+    "itemLookupsPer1000Binds": 1000,
+    "bytesPerQuery": {
+      "median": 10106136,
+      "min": 10106016,
+      "max": 10111504
+    }
+  },
+  "published": {
+    "sha": "5fe703f6a661f6a9bcf886f6973950b44a8cad4a",
+    "tree": "e4ffef493ef8ab3689f20cb801b87ba50289cdec",
+    "personal": {
+      "total": 76,
+      "passed": 76,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "player": {
+      "total": 214,
+      "passed": 214,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "catalog": {
+      "passed": 8,
+      "failed": 0
+    },
+    "usb": {
+      "passed": 6,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 2,
+      "failed": 0
+    },
+    "view": {
+      "passed": 18,
+      "failed": 0
+    },
+    "playback": {
+      "passed": 10,
+      "failed": 0
+    },
+    "bytesPer1000SingleSourceBinds": {
+      "median": 352000,
+      "min": 352000,
+      "max": 352000
+    },
+    "itemLookupsPer1000Binds": 0,
+    "bytesPerQuery": {
+      "median": 1112160,
+      "min": 1112160,
+      "max": 1112384
+    }
+  },
+  "warningMessages": {
+    "app-debug": {
+      "count": 48,
+      "equal": true,
+      "sortedUtf8JoinedWithLF_sha256": "d98e8006abaaa5e368f790e7d92829ebb6adf82216d5498fbe2e613c087a0ef7"
+    },
+    "app-release": {
+      "count": 48,
+      "equal": true,
+      "sortedUtf8JoinedWithLF_sha256": "d98e8006abaaa5e368f790e7d92829ebb6adf82216d5498fbe2e613c087a0ef7"
+    },
+    "effect-debug": {
+      "count": 1,
+      "equal": true,
+      "sortedUtf8JoinedWithLF_sha256": "4c9b79fdcd903c17d297c27c250c5a534ee3cb726f5e2f0219dc746a5e537d92"
+    },
+    "effect-reference-debug": {
+      "count": 1,
+      "equal": true,
+      "sortedUtf8JoinedWithLF_sha256": "4c9b79fdcd903c17d297c27c250c5a534ee3cb726f5e2f0219dc746a5e537d92"
+    },
+    "effect-reference-release": {
+      "count": 1,
+      "equal": true,
+      "sortedUtf8JoinedWithLF_sha256": "4c9b79fdcd903c17d297c27c250c5a534ee3cb726f5e2f0219dc746a5e537d92"
+    },
+    "effect-release": {
+      "count": 1,
+      "equal": true,
+      "sortedUtf8JoinedWithLF_sha256": "4c9b79fdcd903c17d297c27c250c5a534ee3cb726f5e2f0219dc746a5e537d92"
+    }
+  },
+  "repeatChecksOnIdenticalCandidateTree": {
+    "view": {
+      "repetitions": 5,
+      "sameOutputAsPublished": true,
+      "logSHA256": "b1eeb70c7e1e3a4333ce04af0335eefebeb5eadd290f1667079613fef275286f"
+    },
+    "playback": {
+      "repetitions": 25,
+      "sameOutputAsPublished": true,
+      "logSHA256": "bf33b35df5e50c88300db038d399e5f5705066c550c0246a270e77c5f4564f1e"
+    },
+    "probes": {
+      "repetitions": 25,
+      "sameOutputAsPublished": true,
+      "logSHA256": "2b4bac28f8fe10ab9ac485aa06ab55fb0d5c72704585515fb01e5a63870819d7"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+PASS LateSnapshotCannotRepopulate
+PASS EmptyRestoreStillNotifies
+PASS LateCrawlCannotRepublishOrSave
+PASS RetiredForegroundProbeIsCanceled
+PASS InvalidatedSongsBuildDrainsBeforeReplacement
+PASS BackgroundRoundTripDoesNotRestartRetiredCaller
+PASS CancelingOriginalCallerDoesNotPoisonJoiningCaller
+PASS CanceledJoinerReturnsBeforeUninterruptibleResolve
+8/8 headless production-source tests passed.

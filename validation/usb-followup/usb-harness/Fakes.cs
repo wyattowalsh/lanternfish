@@ -55,7 +55,9 @@ namespace Windows.Storage
         public string DisplayName => System.IO.Path.GetFileNameWithoutExtension(Path);
         public DateTimeOffset DateCreated { get; set; } = new(2024, 1, 1, 0, 0, 0, TimeSpan.Zero);
         public StorageItemContentProperties Properties { get; } = new();
-        public static Task<StorageFile> GetFileFromPathAsync(string path) => Task.FromResult(new StorageFile { Path = path });
+        public static Func<string, Task<StorageFile>>? ResolveOverride;
+        public static Task<StorageFile> GetFileFromPathAsync(string path) =>
+            ResolveOverride?.Invoke(path) ?? Task.FromResult(new StorageFile { Path = path });
         public Task<StorageFolder?> GetParentAsync() => Task.FromResult<StorageFolder?>(null);
     }
     public sealed class StorageFolder

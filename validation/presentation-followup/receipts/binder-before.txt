@@ -1,0 +1,9 @@
+run=0 allocated_bytes=1056000 item_lookups=1000
+run=1 allocated_bytes=1056000 item_lookups=1000
+run=2 allocated_bytes=1056000 item_lookups=1000
+run=3 allocated_bytes=1056000 item_lookups=1000
+run=4 allocated_bytes=1056000 item_lookups=1000
+run=5 allocated_bytes=1056000 item_lookups=1000
+run=6 allocated_bytes=1056000 item_lookups=1000
+run=7 allocated_bytes=1056000 item_lookups=1000
+run=8 allocated_bytes=1056000 item_lookups=1000

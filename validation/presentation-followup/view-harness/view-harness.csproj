@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AppDir>$(SourceRoot)/XboxMusicPlayer</AppDir>
+    <DefineConstants Condition="!Exists('$(AppDir)/ViewModels/CatalogViewLifetime.cs')">$(DefineConstants);PREVIOUS_PAYLOAD</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+    <ProjectReference Include="$(SourceRoot)/Lanternfish.Player.Logic/Lanternfish.Player.Logic.csproj" />
+    <ProjectReference Include="$(SourceRoot)/Lanternfish.Personal/Lanternfish.Personal.csproj" />
+    <Compile Include="$(AppDir)/Core/Library/MusicLibrary.cs;$(AppDir)/Core/Library/AlbumKey.cs;$(AppDir)/Core/Library/AlbumMerger.cs" />
+    <Compile Include="$(AppDir)/Core/Models/Track.cs;$(AppDir)/Core/Models/ArtistInfo.cs;$(AppDir)/Core/Models/StreamFormatInfo.cs" />
+    <Compile Include="$(AppDir)/Core/Sources/IMusicSource.cs;$(AppDir)/Core/ErrorCodes.cs;$(AppDir)/Playback/AppForegroundState.cs" />
+    <Compile Include="$(AppDir)/ViewModels/AlbumViewModel.cs;$(AppDir)/ViewModels/AlbumTileViewModel.cs;$(AppDir)/ViewModels/AlbumTileReconciler.cs" />
+    <Compile Include="$(AppDir)/ViewModels/ArtistAlbumsViewModel.cs;$(AppDir)/ViewModels/ArtistSummary.cs;$(AppDir)/ViewModels/ArtistGrouping.cs;$(AppDir)/ViewModels/ArtistInfoRequest.cs" />
+    <Compile Include="$(AppDir)/ViewModels/SearchViewModel.cs;$(AppDir)/ViewModels/SearchTrackRowViewModel.cs;$(AppDir)/ViewModels/ShelfTileViewModel.cs" />
+    <Compile Include="$(AppDir)/ViewModels/CatalogViewLifetime.cs" Condition="Exists('$(AppDir)/ViewModels/CatalogViewLifetime.cs')" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,11 @@
+FAIL ReplacementDuringStart: managed queue changed
+FAIL ReplacementDuringInsert: managed queue changed
+FAIL RemovalDuringInsert: Index must be within the bounds of the List. (Parameter 'index')
+FAIL DisposeDuringStart: published after dispose
+PASS BindAndFailOver
+PASS RuntimeFailover
+FAIL RetiredBinder: obsolete binder still contacted source
+FAIL ReplaceDuringBind: published binding after replacement
+PASS MoveDuringBind
+PASS InsertNextWithAppend
+4/10 passed

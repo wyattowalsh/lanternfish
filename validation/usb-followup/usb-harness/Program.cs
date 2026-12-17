@@ -151,11 +151,38 @@ static class Program
         }
         finally { pending.TrySetResult(drive.Files); }
     }
+    private static async Task StaleProbe(bool rebuild)
+    {
+        Drive(2, 2);
+        var source = new LocalFileSource();
+        var album = (await source.GetAlbumsAsync(0, 10)).Single();
+        source.ReleaseIndex();
+        var old = new TaskCompletionSource<StorageFile>(TaskCreationOptions.RunContinuationsAsynchronously);
+        StorageFile.ResolveOverride = _ => old.Task;
+        try
+        {
+            var first = source.ProbeVolumesAsync();
+            Check(!first.IsCompleted, "expected blocked probe");
+            StorageFile.ResolveOverride = null;
+            if (rebuild) await source.GetAlbumsAsync(0, 10);
+            else await source.ProbeVolumesAsync();
+            Check(source.IsReachable(album), "new observation did not publish");
+            old.SetException(new System.IO.FileNotFoundException());
+            await first;
+            Check(source.IsReachable(album), "older failure hid the newly reachable drive");
+        }
+        finally { StorageFile.ResolveOverride = null; }
+    }
+    private static Task ProbeAfterRebuild() => StaleProbe(true);
+    private static Task ProbeAfterProbe() => StaleProbe(false);
+
     public static async Task<int> Main(string[] args)
     {
         int failures = 0;
         var tests = args.SequenceEqual(new[] { "--query-only" })
             ? new Func<Task>[] { RepeatedQueries }
+            : args.SequenceEqual(new[] { "--probe-only" })
+            ? new Func<Task>[] { ProbeAfterRebuild, ProbeAfterProbe }
             : new Func<Task>[] { Metadata, RepeatedQueries, CancelledWaiter, RetiredBuildDrains, CancelledOwnerDoesNotCancelJoiningCrawl, LastWaiterRetiresAbandonedWork };
         foreach (var test in tests)
         {

@@ -1,0 +1,9 @@
+query=0 allocated_bytes=10111504
+query=1 allocated_bytes=10106136
+query=2 allocated_bytes=10106136
+query=3 allocated_bytes=10106016
+query=4 allocated_bytes=10106136
+query=5 allocated_bytes=10106136
+query=6 allocated_bytes=10106136
+query=7 allocated_bytes=10106360
+query=8 allocated_bytes=10106208
