@@ -1,0 +1,16 @@
+loaded_rows=20002 reachable_after_hide=20002
+FAIL InactiveRows: collapsed projections retained rows
+FAIL ActiveAlbums: album focus, artwork or inactive songs
+FAIL ActiveArtists: artist focus or inactive albums
+FAIL ActiveSongs: identical refresh disturbed song rows
+FAIL PartialRefresh: partial snapshot removed surviving row
+FAIL DuplicateShrink: stale duplicate or lost surviving row
+FAIL ReplacementSource: highlight crossed sources
+FAIL RefreshMetadata: stale metadata or stale playback target
+PASS HideDuringSongs
+PASS JumpKeys
+FAIL ReopenCollapsed: hidden tabs rebuilt
+PASS BasicNavigation
+FAIL RandomizedSongs: stale order or appearance count
+FAIL SourcesSortDeterministically: ambiguous source order
+3/14 passed

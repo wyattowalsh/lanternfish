@@ -1,0 +1,7 @@
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.97 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork

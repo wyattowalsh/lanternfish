@@ -16,6 +16,7 @@ namespace Lanternfish.Core.Sources
     {
         public string SourceId => "test";
         public int Calls;
+        private int _transient;
         public readonly TaskCompletionSource<Uri> Blocked = new(TaskCreationOptions.RunContinuationsAsynchronously);
         public static readonly Uri Url = new("https://example.invalid/track");
         public static readonly Uri File = new("file:///local");
@@ -26,6 +27,7 @@ namespace Lanternfish.Core.Sources
             return track.Id switch
             {
                 "blocked" => Blocked.Task,
+                "transient" when ++_transient == 1 => throw new InvalidOperationException("retry"),
                 "dead" => throw new InvalidOperationException("offline"),
                 "file" => Task.FromResult(File),
                 _ => _url
@@ -108,11 +110,19 @@ namespace Windows.Media.Playback
     public class Items : List<MediaPlaybackItem>
     {
         public int Lookups;
+        public Action? OnFirst;
+        public new void Add(MediaPlaybackItem item)
+        {
+            base.Add(item);
+            if (Count == 1) OnFirst?.Invoke();
+        }
         public new int IndexOf(MediaPlaybackItem item) { Lookups++; return base.IndexOf(item); }
     }
     public class MediaPlaybackList
     {
         public Items Items { get; } = new();
+        public bool AutoAdvance;
+        public MediaPlaybackList() { Items.OnFirst = () => { if (AutoAdvance) MoveTo(0); }; }
         public bool AutoRepeatEnabled, ShuffleEnabled;
         public uint CurrentItemIndex = uint.MaxValue;
         public MediaPlaybackItem? CurrentItem => CurrentItemIndex < Items.Count ? Items[(int)CurrentItemIndex] : null;

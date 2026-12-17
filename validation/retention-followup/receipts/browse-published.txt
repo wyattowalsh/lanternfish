@@ -1,0 +1,16 @@
+loaded_rows=20002 reachable_after_hide=0
+PASS InactiveRows
+PASS ActiveAlbums
+PASS ActiveArtists
+PASS ActiveSongs
+PASS PartialRefresh
+PASS DuplicateShrink
+PASS ReplacementSource
+PASS RefreshMetadata
+PASS HideDuringSongs
+PASS JumpKeys
+PASS ReopenCollapsed
+PASS BasicNavigation
+PASS RandomizedSongs
+PASS SourcesSortDeterministically
+14/14 passed

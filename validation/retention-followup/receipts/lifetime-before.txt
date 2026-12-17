@@ -1,0 +1,18 @@
+FAIL RemoveBeforeBind: removed request contacted source
+FAIL RemoveDuringBind: removed slot published result
+FAIL NoObsoleteFallback: retired binder walked another source
+FAIL NoObsoleteStartFallback: obsolete start walked another source
+FAIL SwapDuringBind: superseded binder outlived runtime swap
+FAIL DuplicateOccurrences: duplicate occurrence alias
+FAIL NoItemBacklink: held binder roots retired media item
+FAIL NoQueueBacklink: held binder roots disposed engine
+FAIL MultiSourceWithoutScan: binding scanned native list or lost failover
+FAIL RetryAfterFailure: retry failed to restore candidates
+FAIL SynchronousAutoPlay: first event read an unpublished row
+FAIL ReentrantReplacement: managed queue changed
+FAIL CurrentWinner: current track retained a losing candidate
+FAIL DisposeDuringBind: disposed engine retried
+PASS ReportExhaustion
+PASS EagerFallback
+PASS QueueOrderAfterEdits
+3/17 passed

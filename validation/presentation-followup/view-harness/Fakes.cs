@@ -105,9 +105,16 @@ namespace Windows.UI.Core
     public sealed class CoreDispatcher
     {
         public int Calls;
-        public bool HasThreadAccess => true;
+        public SynchronizationContext? Ui;
+        public bool HasThreadAccess => Ui == null || SynchronizationContext.Current == Ui;
         public Task RunAsync(CoreDispatcherPriority priority, Action action)
-        { Calls++; action(); return Task.CompletedTask; }
+        {
+            Calls++;
+            if (HasThreadAccess) { action(); return Task.CompletedTask; }
+            var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            Ui!.Post(_ => { action(); tcs.SetResult(true); }, null);
+            return tcs.Task;
+        }
     }
     public class CoreWindow
     {
@@ -140,6 +147,8 @@ namespace Lanternfish
 {
     public sealed class App : Windows.UI.Xaml.Application
     {
+        public bool SourcesRestored => true;
+        public event EventHandler? SourcesRestoredChanged { add { } remove { } }
         public Core.ArtCache ArtCache { get; } = new();
     }
 }
@@ -156,6 +165,10 @@ namespace Lanternfish.Core
         { Gets++; return Fetch(id, ct); }
         public Task<BitmapImage?> TryGetCachedAsync(int cap, string source, string id, CancellationToken ct = default)
             => Fetch(id, ct);
+    }
+    public static class BrowseStateSettings
+    {
+        public static ViewModels.BrowseCategory LastCategory { get; set; }
     }
     public static class SearchHistorySettings
     {
@@ -183,5 +196,15 @@ namespace Lanternfish.Playback
 }
 namespace Lanternfish.ViewModels
 {
-    public enum AlbumSortMode { Alphabetical, RecentlyAdded }
+    public enum LikedSortMode { RecentlyLiked, Title }
+    public class MyMusicViewModel : IDisposable
+    {
+        public MyMusicViewModel(Core.Library.PersonalLibraryService personal, Core.Library.MusicLibrary library) { }
+        public event EventHandler? ContentChanged { add { } remove { } }
+        public LikedSortMode LikedSortMode => LikedSortMode.Title;
+        public IReadOnlyList<string> JumpBarKeys => Array.Empty<string>();
+        public IReadOnlyList<object> LikedSongs => Array.Empty<object>();
+        public IReadOnlyList<object> Playlists => Array.Empty<object>();
+        public void Dispose() { }
+    }
 }

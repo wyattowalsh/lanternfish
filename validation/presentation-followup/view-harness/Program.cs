@@ -67,7 +67,7 @@ internal sealed class Fixture : IDisposable
     public void Dispose() { Library.Dispose(); AppForegroundState.Set(true); }
 }
 
-internal static class Program
+internal static partial class Program
 {
     private static void Require(bool ok, string message)
     { if (!ok) throw new InvalidOperationException(message); }
@@ -492,12 +492,13 @@ internal static class Program
         Require(vm.Sections.Count == 0 && vm.HeroItem == null && vm.ShowEmptyPrompt && !vm.ShowSpinner && calls == 2, "empty query resumed");
     }
 
-    private static async Task<int> Run()
+    private static async Task<int> Run(bool browse)
     {
         var cases = new Func<Task>[] { ArtistArt, ArtistScan, ArtistDisposed, AlbumLateCompletion, AlbumHighlight,
             SearchFast, SearchDebounce, SearchInFlight, SearchRetain, SearchLateOnly, SearchResumeLateSource,
             SearchSourceTimeout, SearchAliasGrouping, ArtistNavigationOwnership, OverlappingArtistGenerations,
             SupersededSearch, ThrowingCancellationDuringHide, CrawlCancellationReentry };
+        if (browse) cases = BrowseCases;
         int failed = 0;
         foreach (var test in cases)
         {
@@ -508,5 +509,5 @@ internal static class Program
         return failed == 0 ? 0 : 1;
     }
 
-    public static int Main(string[] args) => new Pump().Run(args.Contains("--measure") ? Measure : Run);
+    public static int Main(string[] args) => new Pump().Run(args.Contains("--measure") ? Measure : args.Contains("--browse-cost") ? BrowseCost : () => Run(args.Contains("--browse")));
 }

@@ -1,0 +1,20 @@
+PASS ArtistArt
+  hidden artist scan: additional source calls=0, added rows=0
+PASS ArtistScan
+PASS ArtistDisposed
+PASS AlbumLateCompletion
+PASS AlbumHighlight
+PASS SearchFast
+PASS SearchDebounce
+PASS SearchInFlight
+PASS SearchRetain
+PASS SearchLateOnly
+PASS SearchResumeLateSource
+PASS SearchSourceTimeout
+PASS SearchAliasGrouping
+PASS ArtistNavigationOwnership
+PASS OverlappingArtistGenerations
+PASS SupersededSearch
+PASS ThrowingCancellationDuringHide
+PASS CrawlCancellationReentry
+18/18 passed

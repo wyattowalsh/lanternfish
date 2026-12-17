@@ -1,0 +1,2 @@
+debug references=6 markers=7 methods=[App_EnteredBackground, App_EnteredBackground, App_LeavingBackground, OnLaunchedCore, OnLimitChanging, OnUsageIncreased]
+release references=0 markers=0 methods=[]

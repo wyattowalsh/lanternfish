@@ -1,0 +1,155 @@
+{
+  "host": "Linux x64, .NET SDK 10.0.405",
+  "scope": "Managed synthetic fixtures and C# reference checks. No Windows or Xbox run.",
+  "benchmarks": "Medians of 9 synchronous runs following 1 warmup per measurement process. Tiered compilation disabled.",
+  "before": {
+    "sha": "fa769d396dd8874175e10d080921e17ed0d375f8",
+    "tree": "a17e09570289913f55d3f075aef2b9783837c42d",
+    "personal": {
+      "total": 76,
+      "passed": 76,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "player": {
+      "total": 214,
+      "passed": 214,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "catalog": {
+      "passed": 8,
+      "failed": 0
+    },
+    "usb": {
+      "passed": 6,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 2,
+      "failed": 0
+    },
+    "view": {
+      "passed": 18,
+      "failed": 0
+    },
+    "playback": {
+      "passed": 10,
+      "failed": 0
+    },
+    "browse": {
+      "passed": 3,
+      "failed": 11
+    },
+    "rows": {
+      "loaded": 20002,
+      "reachable_after_hide": 20002
+    },
+    "lifetime": {
+      "passed": 3,
+      "failed": 14
+    },
+    "measurements": {
+      "browse-cost": {
+        "rows": 20000,
+        "allocated_bytes": 6007064,
+        "mutations": 0
+      },
+      "single": {
+        "allocated_bytes": 352000,
+        "item_lookups": 0
+      },
+      "queue-cost": {
+        "setup_bytes": 241392,
+        "bind_bytes": 1016000,
+        "item_lookups": 1000
+      }
+    }
+  },
+  "published": {
+    "sha": "67b4b2c5975fd094b1987c0d3907907409911a03",
+    "tree": "ee250fa7067c7c79e94e1de02766f7570ab7573a",
+    "personal": {
+      "total": 76,
+      "passed": 76,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "player": {
+      "total": 214,
+      "passed": 214,
+      "failed": 0,
+      "notExecuted": 0
+    },
+    "catalog": {
+      "passed": 8,
+      "failed": 0
+    },
+    "usb": {
+      "passed": 6,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 2,
+      "failed": 0
+    },
+    "view": {
+      "passed": 18,
+      "failed": 0
+    },
+    "playback": {
+      "passed": 10,
+      "failed": 0
+    },
+    "browse": {
+      "passed": 14,
+      "failed": 0
+    },
+    "rows": {
+      "loaded": 20002,
+      "reachable_after_hide": 0
+    },
+    "lifetime": {
+      "passed": 17,
+      "failed": 0
+    },
+    "measurements": {
+      "browse-cost": {
+        "rows": 20000,
+        "allocated_bytes": 3696,
+        "mutations": 0
+      },
+      "single": {
+        "allocated_bytes": 144000,
+        "item_lookups": 0
+      },
+      "queue-cost": {
+        "setup_bytes": 232496,
+        "bind_bytes": 144000,
+        "item_lookups": 0
+      }
+    },
+    "extra_clean_process_runs": {
+      "browse": {
+        "runs": 8,
+        "matching_primary_output": 8
+      },
+      "playback": {
+        "runs": 20,
+        "matching_primary_output": 20
+      },
+      "lifetime": {
+        "runs": 20,
+        "matching_primary_output": 20
+      }
+    }
+  },
+  "matched_warning_messages_and_counts": {
+    "app-debug.log": 48,
+    "app-release.log": 48,
+    "effect-debug.log": 1,
+    "effect-reference-debug.log": 1,
+    "effect-reference-release.log": 1,
+    "effect-release.log": 1
+  }
+}

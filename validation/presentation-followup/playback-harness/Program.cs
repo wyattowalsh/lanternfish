@@ -6,7 +6,7 @@ using Lanternfish.Core.Models;
 using Lanternfish.Core.Sources;
 using Lanternfish.Playback;
 
-internal static class Program
+internal static partial class Program
 {
     private static TrackMergeResult Entry(params string[] ids)
     {
@@ -166,6 +166,8 @@ internal static class Program
         if (args.Contains("--measure")) { await Measure(); return 0; }
         var tests = new Func<Task>[] { ReplacementDuringStart, ReplacementDuringInsert, RemovalDuringInsert,
             DisposeDuringStart, BindAndFailOver, RuntimeFailover, RetiredBinder, ReplaceDuringBind, MoveDuringBind, InsertNextWithAppend };
+        if (args.Contains("--lifetime")) tests = LifetimeCases;
+        if (args.Contains("--queue-cost")) { await QueueCost(); return 0; }
         int failed = 0;
         foreach (var test in tests)
         {

@@ -1,0 +1,11 @@
+PASS ReplacementDuringStart
+PASS ReplacementDuringInsert
+PASS RemovalDuringInsert
+PASS DisposeDuringStart
+PASS BindAndFailOver
+PASS RuntimeFailover
+PASS RetiredBinder
+PASS ReplaceDuringBind
+PASS MoveDuringBind
+PASS InsertNextWithAppend
+10/10 passed
