@@ -1,0 +1,54 @@
+{
+  "commit": "bdbb9615ef4ec565b57491be0927284e23d802b5",
+  "sdk": "10.0.405",
+  "uwp_package": "6.2.14",
+  "windows_sdk_package": "10.0.26100.1",
+  "mvvm_package": "8.2.2",
+  "package_sha256": {
+    "uwp": "efbca519f56c1a673a7b0a2c4e26f44a0552791e26248cf6e9914ed3e1ce0250",
+    "windows_sdk_cpp": "b4730a467a8f29145fc0136b2b3f626767e985f6aa6e32f1352953c38d6ff5d2",
+    "mvvm": "bdda6b584c3e27ac8964b5994d4153ad000758bb8f5573c169899e3c3ee47306"
+  },
+  "app_project_sources": 137,
+  "effect_project_sources": 5,
+  "synthetic_xaml_fields": 341,
+  "checks": [
+    {
+      "name": "effect-debug",
+      "exit": 0,
+      "source_count": 5,
+      "warning_lines": 1
+    },
+    {
+      "name": "effect-reference-debug",
+      "exit": 0,
+      "source_count": 5,
+      "warning_lines": 1
+    },
+    {
+      "name": "app-debug",
+      "exit": 0,
+      "source_count": 138,
+      "warning_lines": 48
+    },
+    {
+      "name": "effect-release",
+      "exit": 0,
+      "source_count": 5,
+      "warning_lines": 1
+    },
+    {
+      "name": "effect-reference-release",
+      "exit": 0,
+      "source_count": 5,
+      "warning_lines": 1
+    },
+    {
+      "name": "app-release",
+      "exit": 0,
+      "source_count": 138,
+      "warning_lines": 48
+    }
+  ],
+  "scope": "Managed reference-assembly compilation only; no Windows build, XAML compiler, WinMDExp, ILC, C++ or runtime execution."
+}

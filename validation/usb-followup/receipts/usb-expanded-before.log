@@ -1,0 +1,7 @@
+PASS Metadata
+QUERY 2000 files/200 albums: 855999 tag reads; 28871760 managed bytes; 39.64 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+FAIL CancelledWaiter: The operation has timed out.
+FAIL RetiredBuildDrains: retired page still running; replacement scan overlapped it
+FAIL CancelledOwnerDoesNotCancelJoiningCrawl: The operation has timed out.
+FAIL LastWaiterRetiresAbandonedWork: The operation has timed out.

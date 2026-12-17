@@ -1,0 +1,240 @@
+run 1
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 10.95 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 2
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 8.06 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 3
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 10.50 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 4
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 12.17 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 5
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 13.81 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 6
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 11.91 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 7
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 11.89 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 8
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 36.56 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 9
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 14.38 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 10
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 8.45 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 11
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.03 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 12
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.35 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 13
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 9.50 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 14
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.26 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 15
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.22 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 16
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.24 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 17
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 10.68 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 18
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.47 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 19
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 10.52 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 20
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 36.48 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 21
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.80 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 22
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 9.35 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 23
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.62 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 24
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 12.02 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 25
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 11.73 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 26
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 8.19 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 27
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 7.63 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 28
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 10.91 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 29
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 11.67 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork
+run 30
+PASS Metadata
+QUERY 2000 files/200 albums: 0 tag reads; 2954360 managed bytes; 10.63 ms (fake storage)
+PASS RepeatedQueries
+PASS CancelledWaiter
+PASS RetiredBuildDrains
+PASS CancelledOwnerDoesNotCancelJoiningCrawl
+PASS LastWaiterRetiresAbandonedWork

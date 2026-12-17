@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(SourceRoot)/Lanternfish.Player.Logic/Lanternfish.Player.Logic.csproj" />
+    <Compile Include="$(SourceRoot)/XboxMusicPlayer/Core/Sources/LocalFileSource.cs" Link="LocalFileSource.cs" />
+    <Compile Include="$(SourceRoot)/XboxMusicPlayer/Core/Sources/IMusicSource.cs" Link="IMusicSource.cs" />
+    <Compile Include="$(SourceRoot)/XboxMusicPlayer/Core/LocalFileRef.cs" Link="LocalFileRef.cs" />
+    <Compile Include="$(SourceRoot)/XboxMusicPlayer/Core/LocalFileUri.cs" Link="LocalFileUri.cs" />
+    <Compile Include="$(SourceRoot)/XboxMusicPlayer/Core/Models/Track.cs" Link="Track.cs" />
+    <Compile Include="$(SourceRoot)/XboxMusicPlayer/Core/Models/StreamFormatInfo.cs" Link="StreamFormatInfo.cs" />
+    <Compile Include="$(SourceRoot)/XboxMusicPlayer/Core/Models/ArtistInfo.cs" Link="ArtistInfo.cs" />
+  </ItemGroup>
+</Project>

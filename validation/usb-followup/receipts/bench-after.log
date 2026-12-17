@@ -1,0 +1,45 @@
+run 1
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 11.32 ms (fake storage)
+PASS RepeatedQueries
+run 2
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 10.73 ms (fake storage)
+PASS RepeatedQueries
+run 3
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 9.94 ms (fake storage)
+PASS RepeatedQueries
+run 4
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 10.29 ms (fake storage)
+PASS RepeatedQueries
+run 5
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 9.94 ms (fake storage)
+PASS RepeatedQueries
+run 6
+QUERY 2000 files/200 albums: 0 tag reads; 2960824 managed bytes; 11.41 ms (fake storage)
+PASS RepeatedQueries
+run 7
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 11.30 ms (fake storage)
+PASS RepeatedQueries
+run 8
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 10.10 ms (fake storage)
+PASS RepeatedQueries
+run 9
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 9.70 ms (fake storage)
+PASS RepeatedQueries
+run 10
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 13.78 ms (fake storage)
+PASS RepeatedQueries
+run 11
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 12.87 ms (fake storage)
+PASS RepeatedQueries
+run 12
+QUERY 2000 files/200 albums: 0 tag reads; 2960824 managed bytes; 11.50 ms (fake storage)
+PASS RepeatedQueries
+run 13
+QUERY 2000 files/200 albums: 0 tag reads; 2960824 managed bytes; 10.22 ms (fake storage)
+PASS RepeatedQueries
+run 14
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 10.17 ms (fake storage)
+PASS RepeatedQueries
+run 15
+QUERY 2000 files/200 albums: 0 tag reads; 2954632 managed bytes; 10.19 ms (fake storage)
+PASS RepeatedQueries

@@ -1,0 +1,8 @@
+  Lanternfish.Personal -> /workspace/scratch/e100f8c58084/repo/Lanternfish.Personal/bin/Release/netstandard2.0/Lanternfish.Personal.dll
+  Lanternfish.Personal.Tests -> /workspace/scratch/e100f8c58084/repo/Lanternfish.Personal.Tests/bin/Release/net10.0/Lanternfish.Personal.Tests.dll
+Test run for /workspace/scratch/e100f8c58084/repo/Lanternfish.Personal.Tests/bin/Release/net10.0/Lanternfish.Personal.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: /workspace/scratch/e100f8c58084/receipts/published-personal.trx
+
+Passed!  - Failed:     0, Passed:    75, Skipped:     0, Total:    75, Duration: 148 ms - Lanternfish.Personal.Tests.dll (net10.0)
+VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.

@@ -1,0 +1,119 @@
+{
+  "source": "2641fcef6d0d32078dba368813326661cc871f6d",
+  "source_tree": "a41bbe11cb473c5ee622bb856a446e3535f10b4b",
+  "previous_pr": "bdbb9615ef4ec565b57491be0927284e23d802b5",
+  "local_repeat_source": "fbf57dee7c33fad20eca3ede9b8ded3c2e923b82",
+  "local_repeat_tree_equals_published_tree": true,
+  "sdk": "10.0.405",
+  "platform": "Debian 13 Linux x64",
+  "sdk_archive_sha512": "04194d97c08e371b9a91fa0617ad23dc6b228d3f7c776201c01af1433d569f95f3f30c88c6617c3bbc70f54eb8b4c4333a8b02bdb3ec80fb684dce54e2a37da5",
+  "portable": {
+    "personal": {
+      "counters": {
+        "total": 75,
+        "executed": 75,
+        "passed": 75,
+        "failed": 0,
+        "error": 0,
+        "timeout": 0,
+        "aborted": 0,
+        "inconclusive": 0,
+        "passedButRunAborted": 0,
+        "notRunnable": 0,
+        "notExecuted": 0,
+        "disconnected": 0,
+        "warning": 0,
+        "completed": 0,
+        "inProgress": 0,
+        "pending": 0
+      },
+      "trx_sha256": "4595a41034c8348cfb95e23f21d17e854c75e04c0cd58ca8897db05ecb882842"
+    },
+    "player": {
+      "counters": {
+        "total": 212,
+        "executed": 212,
+        "passed": 212,
+        "failed": 0,
+        "error": 0,
+        "timeout": 0,
+        "aborted": 0,
+        "inconclusive": 0,
+        "passedButRunAborted": 0,
+        "notRunnable": 0,
+        "notExecuted": 0,
+        "disconnected": 0,
+        "warning": 0,
+        "completed": 0,
+        "inProgress": 0,
+        "pending": 0
+      },
+      "trx_sha256": "a2e778d883994bfb190b07757df3e0a043c4dd8cf35aa293a18e4a0f9f7fb4e7"
+    }
+  },
+  "catalog": {
+    "passed": 8,
+    "total": 8
+  },
+  "usb": {
+    "baseline_passed": 1,
+    "baseline_failed": 5,
+    "published_passed": 6,
+    "published_total": 6,
+    "identical_tree_repeat_runs": 30,
+    "identical_tree_repeat_scenarios": 180
+  },
+  "managed": {
+    "effect-release.log": {
+      "warning_lines": 1,
+      "messages_match": true
+    },
+    "effect-debug.log": {
+      "warning_lines": 1,
+      "messages_match": true
+    },
+    "effect-reference-debug.log": {
+      "warning_lines": 1,
+      "messages_match": true
+    },
+    "app-release.log": {
+      "warning_lines": 48,
+      "messages_match": true
+    },
+    "effect-reference-release.log": {
+      "warning_lines": 1,
+      "messages_match": true
+    },
+    "app-debug.log": {
+      "warning_lines": 48,
+      "messages_match": true
+    }
+  },
+  "benchmark": {
+    "before": {
+      "runs": 15,
+      "tag_reads": 855999,
+      "median_managed_bytes": 28878464,
+      "min_managed_bytes": 28878464,
+      "max_managed_bytes": 28884656,
+      "median_ms": 25.35,
+      "min_ms": 23.49,
+      "max_ms": 30.21
+    },
+    "after": {
+      "runs": 15,
+      "tag_reads": 0,
+      "median_managed_bytes": 2954632,
+      "min_managed_bytes": 2954632,
+      "max_managed_bytes": 2960824,
+      "median_ms": 10.29,
+      "min_ms": 9.7,
+      "max_ms": 13.78
+    }
+  },
+  "limits": [
+    "No Windows MSBuild, UWP XAML compiler, WinMDExp, ILC, native C++ or app/device execution.",
+    "USB harness uses fake storage; benchmark excludes initial indexing, native memory and actual Xbox performance.",
+    "Onboarding and disk artwork changes are reference-compiled, not runtime-tested."
+  ]
+}

@@ -1,0 +1,45 @@
+run 1
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 25.17 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 2
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 23.99 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 3
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 24.61 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 4
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 25.35 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 5
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 28.81 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 6
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 24.30 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 7
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 23.49 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 8
+QUERY 2000 files/200 albums: 855999 tag reads; 28884656 managed bytes; 24.34 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 9
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 26.15 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 10
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 29.10 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 11
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 27.95 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 12
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 23.68 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 13
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 28.29 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 14
+QUERY 2000 files/200 albums: 855999 tag reads; 28884656 managed bytes; 27.81 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties
+run 15
+QUERY 2000 files/200 albums: 855999 tag reads; 28878464 managed bytes; 30.21 ms (fake storage)
+FAIL RepeatedQueries: catalog queries must not re-read projected tag properties

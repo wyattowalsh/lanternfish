@@ -1,0 +1,8 @@
+  Lanternfish.Player.Logic -> /workspace/scratch/e100f8c58084/repo/Lanternfish.Player.Logic/bin/Release/netstandard2.0/Lanternfish.Player.Logic.dll
+  Lanternfish.Player.Logic.Tests -> /workspace/scratch/e100f8c58084/repo/Lanternfish.Player.Logic.Tests/bin/Release/net10.0/Lanternfish.Player.Logic.Tests.dll
+Test run for /workspace/scratch/e100f8c58084/repo/Lanternfish.Player.Logic.Tests/bin/Release/net10.0/Lanternfish.Player.Logic.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: /workspace/scratch/e100f8c58084/receipts/published-player.trx
+
+Passed!  - Failed:     0, Passed:   212, Skipped:     0, Total:   212, Duration: 153 ms - Lanternfish.Player.Logic.Tests.dll (net10.0)
+VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.

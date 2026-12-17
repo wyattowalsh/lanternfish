@@ -1,0 +1,22 @@
+{
+  "before": {
+    "runs": 15,
+    "tag_reads": 855999,
+    "median_managed_bytes": 28878464,
+    "min_managed_bytes": 28878464,
+    "max_managed_bytes": 28884656,
+    "median_ms": 25.35,
+    "min_ms": 23.49,
+    "max_ms": 30.21
+  },
+  "after": {
+    "runs": 15,
+    "tag_reads": 0,
+    "median_managed_bytes": 2954632,
+    "min_managed_bytes": 2954632,
+    "max_managed_bytes": 2960824,
+    "median_ms": 10.29,
+    "min_ms": 9.7,
+    "max_ms": 13.78
+  }
+}
